@@ -1,3 +1,6 @@
+<img width="1644" height="3840" alt="Screenshot_20261226-151532" src="https://github.com/user-attachments/assets/21d37514-5d12-4503-b7f4-2d383866da7c" />
+<img width="1644" height="3840" alt="Screenshot_20261226-151535" src="https://github.com/user-attachments/assets/d0034eaf-f7ab-4a5a-993f-38ee1c0a4043" />
+<img width="1644" height="3840" alt="Screenshot_20261226-151537" src="https://github.com/user-attachments/assets/9655db42-a1a8-4cee-ba13-4e6fde0c07f4" />
 # ChargeBench
 
 An offline Android battery dashboard and session recorder. Built with Kotlin and Jetpack Compose for Android 8.0 (API 26) and later. The app uses Android's battery APIs, a Compose Canvas chart and app-private SQLite. It has no network permission, tracking, ads, cloud account, chart SDK or storage permission.
